@@ -1,0 +1,79 @@
+:root {
+    --page-font-size: 10px;
+    --box-color: #004db0 ; 
+    --background-color:#181823;
+    --text-color: #e6e6e8;
+    --color1: #646569;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: var(--page-font-size);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8rem;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--background-color) 
+}
+
+#title-container {
+    font-size: 6rem;
+    font-weight: bold;
+    color: var(--text-color);
+
+}
+
+#input-container {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: var(--box-color);
+    border-radius: 10px;
+    color: var(--text-color);
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    font-size: 2rem;
+}
+
+#input-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+#result {
+    font-size: 3rem;
+    padding: 5rem auto;
+}
+
+#definition {
+    width: 50%;
+    font-size: 3rem;
+    background-color: var(--color1);
+    color: var(--text-color);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+
+
